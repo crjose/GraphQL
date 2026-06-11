@@ -1,0 +1,25 @@
+{
+  "name": "curso-graphql-01",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/crjose/GraphQL.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/crjose/GraphQL/issues"
+  },
+  "homepage": "https://github.com/crjose/GraphQL#readme",
+  "dependencies": {
+    "apollo-server": "^3.13.0",
+    "graphql": "^16.14.2"
+  }
+}
